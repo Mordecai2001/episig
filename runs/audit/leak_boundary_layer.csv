@@ -1,0 +1,4 @@
+transform,near_split_drift_pct,boundary_layer,beyond_layer_drift_pct,deep_prefix_drift_pct
+VMD (3 modes),38.11307496200132,109,0.0,5.445655684589013
+STL (period 52),35.48195553624943,109,0.0,11.901834091375948
+"Wavelet (db4, 3 levels)",15.990190843521727,18,0.03395724940999462,0.0

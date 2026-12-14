@@ -1,0 +1,16 @@
+# Training and forecasting (GPU path). Versions are the ones every reported number was produced
+# under: Python 3.10.12, Ubuntu 22.04.5, CUDA 11.8.
+torch==2.7.1
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+tqdm
+
+# Analysis and checking (CPU only). These were run under Python 3.13.5 with numpy 2.2.6,
+# pandas 2.3.3, scipy 1.15.3 and scikit-learn 1.7.2.
+matplotlib
+PyWavelets      # decomposition_leak_probe.py, influence_kernel.py (wavelet transform)
+vmdpy           # decomposition_leak_probe.py, influence_kernel.py (variational mode decomposition)
+requests        # the Delphi Epidata loaders in src/run_sigsirs.py

@@ -1,0 +1,5 @@
+panel,holdout_points,capped,pct,locations,worst_truncation
+ILI,480,5,1.0416666666666667,"hhs1,hhs5",0.718
+ILI-nat,48,0,0.0,,0.0
+FluSurv,588,12,2.0408163265306123,"MD,MI,MN,OH",8.025
+NHSN,1989,22,1.1060834590246356,"az,ga,hi,la,mt,nc,sc,va",7.729

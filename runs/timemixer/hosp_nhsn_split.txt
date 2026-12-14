@@ -1,0 +1,7 @@
+rows=183
+channels=51
+TM_NUM_TRAIN=144
+TM_NUM_TEST=39
+seq_len=52
+pred_len=39
+target=ak

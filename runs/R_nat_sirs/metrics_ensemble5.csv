@@ -1,0 +1,2 @@
+seed,model,series_id,rmse,mae,peak_time_error,peak_mag_error,rmse_full_series,mae_full_series,rmse_fraction,mae_fraction,rmse_full_series_fraction,mae_full_series_fraction
+ensemble,SigSIRS-clock_lie3-anchor-ensemble5,nat,0.91150276236911,0.6119590133428574,6.0,0.6279998779296871,0.5039979635404772,0.18709574930227488,0.0091150276236911,0.006119590133428574,0.005039979635404772,0.0018709574930227488

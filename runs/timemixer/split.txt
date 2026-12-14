@@ -1,0 +1,7 @@
+rows=157
+split_idx=109
+num_train=99
+num_vali=10
+num_test=48
+seq_len=52
+pred_len=48

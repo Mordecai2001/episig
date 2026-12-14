@@ -1,0 +1,7 @@
+rows=157
+channels=10
+TM_NUM_TRAIN=109
+TM_NUM_TEST=48
+seq_len=52
+pred_len=48
+target=hhs1

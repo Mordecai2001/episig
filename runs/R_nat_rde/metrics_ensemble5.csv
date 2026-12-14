@@ -1,0 +1,2 @@
+seed,model,series_id,rmse,mae,peak_time_error,peak_mag_error,rmse_full_series,mae_full_series,rmse_fraction,mae_fraction,rmse_full_series_fraction,mae_full_series_fraction
+ensemble,NeuralRDE-rde-anchor-ensemble5,nat,0.8160537741193378,0.5285359064737956,6.0,1.6781831741333004,0.4512212768578715,0.16159059560982283,0.008160537741193378,0.005285359064737955,0.004512212768578715,0.0016159059560982283

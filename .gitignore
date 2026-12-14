@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pt
+.DS_Store
+# the paper's SEC/ goes here only to run checks/check_paper_numbers.py
+aaai/

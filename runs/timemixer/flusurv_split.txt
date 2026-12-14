@@ -1,0 +1,7 @@
+rows=763
+channels=14
+TM_NUM_TRAIN=721
+TM_NUM_TEST=42
+seq_len=52
+pred_len=42
+target=CA
